@@ -16,5 +16,5 @@ MVC architecture offers a lot of advantages for a programmer when developing app
 
 *  Adoption of MVC makes an application more expressive and easy to understand.
 
-* 1. Extending and testing of the application becomes easy.
+* Extending and testing of the application becomes easy.
 
